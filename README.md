@@ -20,7 +20,7 @@
 ### 🛠️ Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,php,symfony,python,js,html,css,mysql,git,github,linux,idea&perline=12" alt="Technologies">
+  <img src="https://skillicons.dev/icons?i=java,php,symfony,python,flask,js,html,css,mysql,postgres,redis,docker,nginx,git,github,linux,idea&perline=9" alt="Technologies">
 </p>
 
 **Aussi :** JavaFX · Twig · Doctrine · Maven · Appian (low-code / BPM)
@@ -31,6 +31,7 @@
 |---|---|---|
 | 🏥 [**HSP-JavaFx**](https://github.com/mathis-semery/HSP-JavaFx) | Application desktop de gestion d'un service d'urgences : patients, hospitalisations, stocks et rôles | Java · JavaFX · MySQL |
 | 🌐 [**HSP-Symfony**](https://github.com/mathis-semery/HSP-Symfony) | GDH Console, plateforme web hospitalière : offres, candidatures, événements et forums | PHP · Symfony · MySQL |
+| 🐳 [**NovaCart**](https://github.com/mathis-semery/NovaCart) | Conteneurisation d'une plateforme e-commerce : reverse proxy, API, base de données, cache, environnements dev et prod, secrets et healthchecks | Docker Compose · Nginx · Flask · PostgreSQL · Redis |
 | ✈️ [**Gestion-Aeroport-Symfony**](https://github.com/mathis-semery/Gestion-Aeroport-Symfony) | Gestion d'aéroport : vols, avions, réservations et congés | PHP · Symfony · Twig |
 | 💼 [**portFolio**](https://github.com/mathis-semery/portFolio) | Mon portfolio personnel, en ligne sur GitHub Pages | HTML · CSS · JS |
 | 🐧 [**Guide-Deploiement-LAMP-Debian**](https://github.com/mathis-semery/Guide-Deploiement-LAMP-Debian) | Guide pour déployer un site web sous Debian 12 avec une stack LAMP | Linux · Apache · MySQL · PHP |
