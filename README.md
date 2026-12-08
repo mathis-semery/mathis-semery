@@ -1,6 +1,6 @@
 <h1 align="center">Salut, moi c'est Mathis 👋</h1>
 <p align="center">
-  <b>Étudiant BTS SIO SLAM</b> · <b>Développeur en alternance au Ministère des Armées</b><br>
+  <b>Étudiant en Bachelor Architecture Logicielle à l'ESGI</b> · <b>Développeur en alternance au Ministère des Armées</b><br>
   Développement d'applications web, desktop et low-code
 </p>
 
@@ -12,10 +12,10 @@
 
 ### 🧑‍💻 À propos
 
-- 🎓 En **BTS SIO option SLAM** (2024-2026) au Lycée Privé Robert Schuman, à Dugny
+- 🎓 En **Bachelor Architecture Logicielle** à l'**ESGI**
+- 📜 Diplômé d'un **BTS SIO option SLAM**
 - 💼 En **alternance comme développeur au Ministère des Armées** : applications internes sur **Appian** (low-code, BPM)
 - 🏥 Projet phare : **HSP**, une plateforme de gestion hospitalière en deux versions (desktop JavaFX et web Symfony)
-- 🔭 Veille technologique : l'IA dans les plateformes low-code et Appian Edge
 
 ### 🛠️ Technologies
 
